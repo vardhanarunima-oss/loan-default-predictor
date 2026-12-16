@@ -4,7 +4,7 @@ Predicts the risk that a borrower will be seriously delinquent within 2 years.
 Trained on the "Give Me Some Credit" dataset (150k records, 6.7% defaults).
 
 ## Live demo
-[add your Streamlit link here]
+https://loan-default-predictor-5x3yz.streamlit.app/
 
 ## Approach
 - Handled severe class imbalance: compared no resampling, SMOTE and class weights
