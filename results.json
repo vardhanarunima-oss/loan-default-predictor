@@ -1,0 +1,66 @@
+{
+  "results": [
+    {
+      "model": "LogReg baseline",
+      "recall": 0.045,
+      "precision": 0.581,
+      "f1": 0.083,
+      "roc_auc": 0.714
+    },
+    {
+      "model": "RF no resampling",
+      "recall": 0.171,
+      "precision": 0.605,
+      "f1": 0.267,
+      "roc_auc": 0.868
+    },
+    {
+      "model": "RF + SMOTE",
+      "recall": 0.659,
+      "precision": 0.231,
+      "f1": 0.342,
+      "roc_auc": 0.841
+    },
+    {
+      "model": "RF + class weights",
+      "recall": 0.738,
+      "precision": 0.234,
+      "f1": 0.355,
+      "roc_auc": 0.866
+    },
+    {
+      "model": "GradBoost + class weights",
+      "recall": 0.77,
+      "precision": 0.222,
+      "f1": 0.344,
+      "roc_auc": 0.869
+    }
+  ],
+  "features": [
+    "RevolvingUtilizationOfUnsecuredLines",
+    "age",
+    "NumberOfTime30-59DaysPastDueNotWorse",
+    "DebtRatio",
+    "MonthlyIncome",
+    "NumberOfOpenCreditLinesAndLoans",
+    "NumberOfTimes90DaysLate",
+    "NumberRealEstateLoansOrLines",
+    "NumberOfTime60-89DaysPastDueNotWorse",
+    "NumberOfDependents"
+  ],
+  "importances": {
+    "RevolvingUtilizationOfUnsecuredLines": 0.0687,
+    "age": 0.008,
+    "NumberOfTime30-59DaysPastDueNotWorse": 0.0326,
+    "DebtRatio": 0.0073,
+    "MonthlyIncome": 0.0026,
+    "NumberOfOpenCreditLinesAndLoans": 0.0049,
+    "NumberOfTimes90DaysLate": 0.0319,
+    "NumberRealEstateLoansOrLines": 0.001,
+    "NumberOfTime60-89DaysPastDueNotWorse": 0.0149,
+    "NumberOfDependents": 0.001
+  },
+  "threshold": 0.7500000000000001,
+  "cost_at_0.5": 7727,
+  "cost_at_best": 6310
+}
